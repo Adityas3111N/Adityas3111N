@@ -29,6 +29,50 @@ I enjoy building products end-to-end — from understanding the problem and desi
 
 ---
 
+## 🚀 What I'm Building
+
+### 🏋️ Movo
+
+**A psychology-based fitness app designed around behavioral mechanics, social accountability and retention.**
+
+Habit tracking with buddies, Clans, WillPower Ratings, Proof Wall, Streaks, Memory Wall and in-app messaging.
+
+**Stack:** React Native · NestJS · PostgreSQL · Zustand · Redis · BullMQ
+
+[🔗 View Movo](https://github.com/Adityas3111N/movo-real)
+
+---
+
+### 📩 MailApply
+
+**Qualified people still get rejected. Recruiters still struggle to find qualified candidates.**
+
+MailApply aims to help qualified candidates get discovered instead of being buried among thousands of applications.
+
+[🌐 Visit MailApply](https://mailapply.in)
+
+---
+
+### 🌿 Evergreen Explorers
+
+**A wellness retreat platform built around one idea: come back more energised than you left.**
+
+No planning stress. Just freedom and enjoyment.
+
+[🌐 Visit Evergreen Explorers](https://evergreen-explorers-web-real.vercel.app)
+
+---
+
+### 🎬 VidTube
+
+**A full-stack video platform with uploads, subscriptions, playlists and comments.**
+
+**Stack:** React · Redux Toolkit · Node.js · Express · MongoDB · Cloudinary
+
+[🔗 View Projects](https://github.com/Adityas3111N)
+
+---
+
 ## 💻 Tech Stack
 
 ### Frontend
@@ -46,7 +90,7 @@ I enjoy building products end-to-end — from understanding the problem and desi
 ### Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,docker" />
+  <img src="https://skillicons.dev/icons?i=git,github,postman" />
 </p>
 
 ---
@@ -69,48 +113,6 @@ I'm interested in the engineering problems that appear when software grows beyon
 
 ---
 
----
-
-## 🧠 Problem Solving & Fundamentals
-
-<div align="center">
-
-### 310+ LeetCode Problems
-**1578 Rating**
-
-### GATE 2026
-**Qualified · 91 Percentile**
-
-</div>
-
-## 💻 Tech Stack
-
-**Languages**
-
-TypeScript · JavaScript · C++ · SQL
-
-## 💻 Tech Stack
-
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,redux" />
-</p>
-
-### Backend & Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mongodb,redis" />
-</p>
-
-### Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,docker" />
-</p>
-
----
-
 ## 🤖 AI + Engineering
 
 I'm interested in using AI as an engineering multiplier — not as a replacement for engineering fundamentals.
@@ -128,6 +130,20 @@ I use AI tools to:
 I'm also exploring **AI-enabled products** and how AI can change the way software is built and used.
 
 > AI should make engineers more capable — while judgement, understanding and ownership remain human responsibilities.
+
+---
+
+## 🧠 Problem Solving & Fundamentals
+
+<div align="center">
+
+### 310+ LeetCode Problems
+**1578 Rating**
+
+### GATE 2026
+**Qualified · 91 Percentile**
+
+</div>
 
 ---
 
