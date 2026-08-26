@@ -1,10 +1,29 @@
+<div align="center">
+
 # Hi 👋 I'm Aditya Singh
 
 ### Full Stack Engineer · Product Builder · Systems Enthusiast
 
-> Building products for problems I couldn't ignore.
+*Building products for problems I couldn't ignore.*
 
-I'm a Full Stack Developer working with React, Next.js, TypeScript, Node.js, NestJS and PostgreSQL.
+<a href="https://www.linkedin.com/in/aditya-singh-0a7181349/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/Adityas3111N">
+  <img src="https://img.shields.io/badge/GitHub-Adityas3111N-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
+<a href="https://leetcode.com/u/aditya311N/">
+  <img src="https://img.shields.io/badge/LeetCode-310%2B%20Solved-FFA116?style=flat-square&logo=leetcode&logoColor=white" />
+</a>
+<a href="mailto:singhaditya4333@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+I'm a Full Stack Developer working primarily with **React, Next.js, TypeScript, Node.js, NestJS and PostgreSQL**.
 
 I enjoy building products end-to-end — from understanding the problem and designing workflows to building the frontend, APIs, databases and backend systems.
 
