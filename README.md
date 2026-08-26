@@ -29,57 +29,59 @@ I enjoy building products end-to-end — from understanding the problem and desi
 
 ---
 
-## 🚀 What I'm Building
+## 💻 Tech Stack
 
-### 🏋️ Movo
+### Frontend
 
-A psychology-based fitness app designed around behavioral mechanics, social accountability and retention.
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,redux" />
+</p>
 
-**Features:** Habit tracking · Clans · WillPower Ratings · Proof Wall · Streaks · Memory Wall · In-app Messaging
+### Backend & Databases
 
-**Stack:** React Native · NestJS · PostgreSQL · Zustand · Redis · BullMQ
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mongodb,redis" />
+</p>
 
-[View Movo →](https://github.com/Adityas3111N/movo-real)
+### Tools
 
-### 📩 MailApply
-
-Qualified people still get rejected. Recruiters still struggle to find qualified candidates.
-
-MailApply aims to help qualified candidates get noticed instead of being buried among thousands of applications.
-
-[Visit MailApply →](https://mailapply.in)
-
-### 🌿 Evergreen Explorers
-
-A wellness retreat platform built around one idea:
-
-**Come back more energised than you left.**
-
-No planning stress. Just freedom and enjoyment.
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,docker" />
+</p>
 
 ---
 
 ## ⚙️ What I'm Going Deeper Into
 
-- Distributed Systems
-- Database Internals
-- Caching & Performance
-- Backend Architecture
-- System Design
-- AI-Assisted Software Engineering
-- AI-Enabled Products
+I'm interested in the engineering problems that appear when software grows beyond its first version.
 
-> I don't just want to make software work. I want to understand why it works, where it breaks, and how to make it survive scale.
+- 🧩 Distributed Systems
+- 🗄️ Database Internals
+- ⚡ Caching & Performance
+- 🏗️ Backend Architecture
+- 🔄 Queues & Background Processing
+- 🔐 Authentication & Authorization
+- 📐 System Design
+- 🤖 AI-Assisted Software Engineering
+
+> I don't just want to make software work.
+> I want to understand why it works, where it breaks, and how to make it survive scale.
+
+---
 
 ---
 
-## 🧠 Problem Solving
+## 🧠 Problem Solving & Fundamentals
 
-**310+ LeetCode Problems · 1578 Rating**
+<div align="center">
 
-**GATE 2026 Qualified · 91 Percentile**
+### 310+ LeetCode Problems
+**1578 Rating**
 
----
+### GATE 2026
+**Qualified · 91 Percentile**
+
+</div>
 
 ## 💻 Tech Stack
 
@@ -111,14 +113,60 @@ TypeScript · JavaScript · C++ · SQL
 
 ## 🤖 AI + Engineering
 
-I'm interested in AI-assisted software engineering — using AI to research, understand unfamiliar codebases, prototype, debug, refactor, test and improve development workflows.
+I'm interested in using AI as an engineering multiplier — not as a replacement for engineering fundamentals.
 
-I believe AI should make engineers more capable, not replace fundamentals, judgement or ownership.
+I use AI tools to:
+
+- 🔍 Research unfamiliar technologies and codebases
+- 🧪 Prototype and explore alternative implementations
+- 🐛 Debug and investigate problems
+- ♻️ Refactor and improve existing code
+- 📝 Generate and improve documentation
+- 🧪 Assist with test creation
+- ⚡ Accelerate repetitive development workflows
+
+I'm also exploring **AI-enabled products** and how AI can change the way software is built and used.
+
+> AI should make engineers more capable — while judgement, understanding and ownership remain human responsibilities.
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Adityas3111N&show_icons=true&hide_border=true&theme=transparent" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adityas3111N&layout=compact&hide_border=true&theme=transparent" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Adityas3111N&hide_border=true&theme=transparent" />
+
+</div>
 
 ---
 
 ## 📫 Let's Connect
 
-[LinkedIn](https://www.linkedin.com/in/aditya-singh-0a7181349/) · [GitHub](https://github.com/Adityas3111N) · [LeetCode](https://leetcode.com/u/aditya311N/)
+<div align="center">
 
-📧 singhaditya4333@gmail.com
+<a href="https://www.linkedin.com/in/aditya-singh-0a7181349/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/Adityas3111N">
+  <img src="https://img.shields.io/badge/GitHub-Adityas3111N-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
+
+<a href="https://leetcode.com/u/aditya311N/">
+  <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=white" />
+</a>
+
+<a href="mailto:singhaditya4333@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+</a>
+
+</div>
