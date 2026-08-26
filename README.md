@@ -58,21 +58,23 @@ Habit tracking · Clans · WillPower Ratings · Proof Wall · Streaks · Memory 
 
 ---
 
+### 🎬 VidTube
+
+**Full-stack video platform with uploads, subscriptions, playlists and comments.**
+
+**React · Node.js · Express · MongoDB**
+
+[🌐 Live Demo →](https://youtube-frontend-one-ruddy.vercel.app/)
+
+---
+
 ### 🌿 Evergreen Explorers
 
 **Wellness retreat platform built around one idea: come back more energised than you left.**
 
 No planning stress. Just freedom and enjoyment.
 
-[Visit Evergreen Explorers →](https://evergreen-explorers-web-real.vercel.app)
-
----
-
-### 🎬 VidTube
-
-**Full-stack video platform with uploads, subscriptions, playlists and comments.**
-
-**React · Node.js · Express · MongoDB**
+[🌐 Visit Evergreen Explorers →](https://evergreen-explorers-web-real.vercel.app)
 
 ---
 
