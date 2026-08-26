@@ -151,7 +151,7 @@ I'm also exploring **AI-enabled products** and how AI can change the way softwar
 
 <div align="center">
 
-<img src="https://github-readme-stats.tuhidulhossain.com/api/stats?username=Adityas3111N&theme=github_dark&show_icons=true&hide_border=true" />
+<img src="https://github-readme-stats.tuhidulhossain.com/api/stats?username=Adityas3111N&theme=github_dark&show_icons=true&hide_border=true&include_all_commits=true" />
 
 <img src="https://github-readme-stats.tuhidulhossain.com/api/top-langs?username=Adityas3111N&theme=github_dark&hide_border=true" />
 
