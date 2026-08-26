@@ -154,11 +154,14 @@ I'm also exploring **AI-enabled products** and how AI can change the way softwar
 <img src="https://github-readme-stats.tuhidulhossain.com/api/stats?username=Adityas3111N&show_icons=true" />
 
 <img src="https://github-readme-stats.tuhidulhossain.com/api/top-langs?username=Adityas3111N" />
+
 </div>
+
+<br>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Adityas3111N&hide_border=true&theme=transparent" />
+<img src="https://streak-stats.demolab.com/?user=Adityas3111N&hide_border=true&theme=transparent" />
 
 </div>
 
