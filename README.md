@@ -87,21 +87,25 @@ No planning stress. Just freedom and enjoyment.
 
 TypeScript · JavaScript · C++ · SQL
 
-**Frontend**
+## 💻 Tech Stack
 
-React · Next.js · React Native · Redux Toolkit · Zustand
+### Frontend
 
-**Backend**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,redux" />
+</p>
 
-Node.js · NestJS · Express.js · REST APIs
+### Backend & Databases
 
-**Databases & Infrastructure**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mongodb,redis" />
+</p>
 
-PostgreSQL · MongoDB · Redis · BullMQ · Prisma
+### Tools
 
-**Tools**
-
-Git · Postman
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,docker" />
+</p>
 
 ---
 
